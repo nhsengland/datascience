@@ -217,6 +217,7 @@ nav:
       - Birthweight and SGA in singleton babies by ethnicity: mres/17-trushna-shah.md
       - Quality vs technical efficiency in NHS trusts: mres/18-edmund-haacke.md
       - Bowel cancer risk prediction using NHS 111 and prescriptions: mres/19-piyali-dutta.md
+      - Forecasting NHS 111 and 999 call volumes: mres/20-mckenna-martha-nhs-england.md
   - Articles:
     - articles/index.md
   - Playbooks: playbooks.md
