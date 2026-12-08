@@ -10,8 +10,7 @@ plugins:
   - blog:
       blog_dir: articles
       authors_file: "{blog}/.authors.yml"
-  - tags:
-      tags_file: our_work/tags.md
+  - tags
   - exclude:
       glob:
         - our_work/template-project.md
