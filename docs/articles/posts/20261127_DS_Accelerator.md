@@ -95,6 +95,6 @@ If there are more applications than capacity, applicants with coding experience 
 
 ## Applications for the next cohort are now open
 
-To apply, complete the applicant form and send it to DataScience@dhsc.gov.uk by **08 January 2027**. The next programme will run from **01 February 2027** to **30 April 2027**. The scheme is open to anyone working in NHS BSA, NHS England, or DHSC.
+To apply, please email DataScience@dhsc.gov.uk and express your interest by **08 January 2027**. The next programme will run from **01 February 2027** to **30 April 2027**. The scheme is open to anyone working in NHS BSA, NHS England, or DHSC.
 
 Experienced data scientists can also support the programme as mentors. Mentors typically provide around an hour of support each week, with occasional additional time for code review and troubleshooting. If you are interested in mentoring, please also fill out the form and reach out to [datascience@dhsc.gov.uk](mailto:datascience@dhsc.gov.uk). You will be sent a skills matrix to fill out to be best paired with a mentee.
