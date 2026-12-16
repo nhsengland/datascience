@@ -6,8 +6,8 @@ categories:
     - Synthetic Data
     - Evaluation
     - LLMs
-links: https://github.com/nhsengland/synthetic_clinical_notes
-    - 
+links:
+    - GitHub repository: https://github.com/nhsengland/synthetic_clinical_notes
 slug: synthetic_clinical_notes
 description: >
     This article explores our recent work creating synthetic patient pathways, with corresponding clinical notes at every step of the journey. 

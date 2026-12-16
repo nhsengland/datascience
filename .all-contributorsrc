@@ -271,7 +271,9 @@
       "profile": "http://linkedin.com/in/jrdwilson/",
       "contributions": [
         "blog",
-        "ideas"
+        "ideas",
+        "content",
+        "mentoring"
       ]
     },
     {
@@ -392,6 +394,15 @@
       "contributions": [
         "bug",
         "maintenance"
+      ]
+    },
+    {
+      "login": "jriley-dhsc",
+      "name": "jriley-dhsc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49435556?v=4",
+      "profile": "https://github.com/jriley-dhsc",
+      "contributions": [
+        "blog"
       ]
     }
   ],
