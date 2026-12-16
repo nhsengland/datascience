@@ -1,14 +1,10 @@
 # DS Quality Framework
 
-**Quality** in data science is the structured and systematic process of ensuring that every aspect of a project—from shaping the commission and setting up a team, understanding user needs, choosing the right methodology and building a tool through to generating outputs and communicating them for impact—is robust, reliable, ethical, and fit for purpose.
-
-It involves selecting well-justified approaches, applying consistent standards, conducting critical peer reviews, and verifying that all processes are correctly implemented. It validates that the final outputs effectively address the original problem and meet stakeholder needs, and provides a structure in which we can operate ethically and safely, continually build our good practice, and enhance our impact.
-
 ## Our Story and Purpose
 
-We have developed this framework over time to provide a practical, single point of reference for quality assurance throughout all stages of a data science project—in short, it's how we do things around here. It draws heavily on the principles of *The Aqua Book* and wider public-sector analytical standards, adapted specifically for the realities of modern data science—such as iterative development, complex data pipelines, reproducibility, transparency, and responsible use of models and algorithms.
+We have developed this framework over time to provide a practical, single point of reference for quality assurance throughout all stages of a data science project. It draws heavily on the principles of *The Aqua Book* and wider public-sector analytical standards, adapted specifically for the realities of data science such as iterative development, complex data pipelines, reproducibility, transparency, and responsible use of models and algorithms.
 
-While it grew out of our own team's work, our aspiration is that it is useful to anyone across the NHS working on data science projects—whether you are leading a full end-to-end build, running an analytical piece of work, or supporting delivery in a wider team.
+While it grew out of our own team's work, our aspiration is that it is useful to anyone across the NHS working on data science projects, whether you are leading a full end-to-end build, running an analytical piece of work, or supporting delivery in a wider team.
 
 ## How the Framework Works
 
@@ -24,6 +20,10 @@ The level of rigour applied should be proportionate to the project's risk, compl
 We share supporting guidance alongside standardised templates created by our team to provide a consistent way of logging and recording how we put the quality dimensions into practice. We hope these resources are useful to others, though please note that some references or materials may relate to internal contexts or conventions that may not apply everywhere.
 
 A key resource is the **Quality Assurance Log** (`QA Log_template`, available under Templates). It provides an ongoing record of quality assurance throughout the project lifecycle, helping teams log evidence of how dimensions have been accounted for, record reviews and status, evaluate compliance, identify gaps, signpost supporting evidence, support discussions with commissioners and analytical assurers, and maintain a clear audit trail of key decisions.
+
+**Quality** in data science is the structured and systematic process of ensuring that every aspect of a project—from shaping the commission and setting up a team, understanding user needs, choosing the right methodology and building a tool through to generating outputs and communicating them for impact—is robust, reliable, ethical, and fit for purpose.
+
+It involves selecting well-justified approaches, applying consistent standards, conducting critical peer reviews, and verifying that all processes are correctly implemented. It validates that the final outputs effectively address the original problem and meet stakeholder needs, and provides a structure in which we can operate ethically and safely, continually build our good practice, and enhance our impact.
 
 # Start Here
 

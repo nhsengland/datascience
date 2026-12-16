@@ -1,6 +1,6 @@
 # DS_xxx: Project closure_
 
-##### The goal of this page is to provide a clear end point for a project with links to relevant documentation and information. The closure checklist provides suggested activities and admin tasks to complete when closing the project.
+The goal of this page is to provide a clear end point for a project with links to relevant documentation and information. The closure checklist provides suggested activities and admin tasks to complete when closing the project.
 
 | The Project Name | Project name |
 | --- | --- |
@@ -16,16 +16,10 @@
 
 ### Closure Checklist:
 
-See the below list for activities to complete when closing your project.
+See the below list for activities to complete when closing your project. Strongly encouraged:
 
-Strongly encouraged:
-
-Deliver a presentation  
-
-Create or update the project page on the DS website  
-
-Ensure documentation of all standard BAU processes  
-
-Create or update project KERs  
-
-Finalise projects lessons learnt
+- [ ] Deliver a presentation
+- [ ] Create or update the project page on the DS website
+- [ ] Ensure documentation of all standard BAU processes
+- [ ] Create or update project KERs
+- [ ] Finalise projects lessons learnt
