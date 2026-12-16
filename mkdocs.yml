@@ -249,29 +249,29 @@ nav:
     - 🪜 Proportionate QA: qaf/🪜 Proportionate QA.md
     - Guidance:
       - Guidance: qaf/guidance/guidance.md
-    - Assumptions Log Guide: qaf/guidance/Assumptions Log Guide.md
-    - Introduction to Quality Assurance: qaf/guidance/Introduction to Quality Assurance.md
-    - Quality Framework Guides: qaf/guidance/Quality Framework Guides.md
-    - Risk Log Guide: qaf/guidance/Risk Log Guide.md
-    - Role Descriptions Guide: qaf/guidance/Role Descriptions Guide.md
+      - Assumptions Log Guide: qaf/guidance/Assumptions Log Guide.md
+      - Introduction to Quality Assurance: qaf/guidance/Introduction to Quality Assurance.md
+      - Quality Framework Guides: qaf/guidance/Quality Framework Guides.md
+      - Risk Log Guide: qaf/guidance/Risk Log Guide.md
+      - Role Descriptions Guide: qaf/guidance/Role Descriptions Guide.md
     - Templates:
-    - Assumptions Log_template: qaf/templates/Assumptions Log_template.md
-    - BAU_template: qaf/templates/BAU_template.md
-    - Comms & Marketing_template: qaf/templates/Comms & Marketing_template.md
-    - DS Quality Framework Templates: qaf/templates/DS Quality Framework Templates.md
-    - DS Quality Framework Templates_template: qaf/templates/DS Quality Framework Templates_template.md
-    - Data Hazards_template: qaf/templates/Data Hazards_template.md
-    - Data_template: qaf/templates/Data_template.md
-    - Documents_template: qaf/templates/Documents_template.md
-    - Information Governance_template: qaf/templates/Information Governance_template.md
-    - Lessons Learnt_template: qaf/templates/Lessons Learnt_template.md
-    - Model Card -Model Name_template: qaf/templates/Model Card -Model Name_template.md
-    - Project closure_template: qaf/templates/Project closure_template.md
-    - QA Log_template: qaf/templates/QA Log_template.md
-    - Risk Log_template: qaf/templates/Risk Log_template.md
-    - Roadmap_template: qaf/templates/Roadmap_template.md
-    - Scope_template: qaf/templates/Scope_template.md
-    - Stakeholders_template: qaf/templates/Stakeholders_template.md
+      - Assumptions Log_template: qaf/templates/Assumptions Log_template.md
+      - BAU_template: qaf/templates/BAU_template.md
+      - Comms & Marketing_template: qaf/templates/Comms & Marketing_template.md
+      - DS Quality Framework Templates: qaf/templates/DS Quality Framework Templates.md
+      - DS Quality Framework Templates_template: qaf/templates/DS Quality Framework Templates_template.md
+      - Data Hazards_template: qaf/templates/Data Hazards_template.md
+      - Data_template: qaf/templates/Data_template.md
+      - Documents_template: qaf/templates/Documents_template.md
+      - Information Governance_template: qaf/templates/Information Governance_template.md
+      - Lessons Learnt_template: qaf/templates/Lessons Learnt_template.md
+      - Model Card -Model Name_template: qaf/templates/Model Card -Model Name_template.md
+      - Project closure_template: qaf/templates/Project closure_template.md
+      - QA Log_template: qaf/templates/QA Log_template.md
+      - Risk Log_template: qaf/templates/Risk Log_template.md
+      - Roadmap_template: qaf/templates/Roadmap_template.md
+      - Scope_template: qaf/templates/Scope_template.md
+      - Stakeholders_template: qaf/templates/Stakeholders_template.md
   - Useful links: useful_links.md
   - Site Info: meta_page.md
 theme:
