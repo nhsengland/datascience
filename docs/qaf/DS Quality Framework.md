@@ -1,20 +1,29 @@
 # DS Quality Framework
 
-**Quality** in data science refers to the structured and systematic process of ensuring that every aspect of a project—from setting up a team, understanding user needs, selecting the right methodology and building a tool through to generating outputs and communicating them for impact—is robust, reliable, and fit for purpose.
+**Quality** in data science is the structured and systematic process of ensuring that every aspect of a project—from shaping the commission and setting up a team, understanding user needs, choosing the right methodology and building a tool through to generating outputs and communicating them for impact—is robust, reliable, ethical, and fit for purpose.
 
 It involves selecting well-justified approaches, applying consistent standards, conducting critical peer reviews, and verifying that all processes are correctly implemented. It validates that the final outputs effectively address the original problem and meet stakeholder needs, and provides a structure in which we can operate ethically and safely, continually build our good practice, and enhance our impact.
 
-This framework is a single point of reference for quality assurance and best practices throughout all stages of a data science project. It's how we do things around here. 
+## Our Story and Purpose
 
-## **Explore the framework**
+We have developed this framework over time to provide a practical, single point of reference for quality assurance throughout all stages of a data science project—in short, it's how we do things around here. It draws heavily on the principles of *The Aqua Book* and wider public-sector analytical standards, adapted specifically for the realities of modern data science—such as iterative development, complex data pipelines, reproducibility, transparency, and responsible use of models and algorithms.
 
-Each quality dimension has its own page describing the relevant principles and practices.
+While it grew out of our own team's work, our aspiration is that it is useful to anyone across the NHS working on data science projects—whether you are leading a full end-to-end build, running an analytical piece of work, or supporting delivery in a wider team.
 
-# Guidance and Templates
+## How the Framework Works
 
-We share selected templates used by our team to evidence how we put the quality dimensions into practice, alongside guidance developed to support our work. We hope these resources are useful to others, but please note that some guidance references internal documents, systems or locations that may not be accessible to external users.
+The framework is organised around **23 quality assurance dimensions** grouped across the project lifecycle below. Each dimension has its own page setting out:
 
-A key resource is the **Quality Assurance Log** (DS_xxx- QA Log_), available under *Templates*. It provides an ongoing record of quality assurance throughout the project lifecycle, helping teams evaluate compliance, identify gaps, signpost supporting evidence, support discussions with commissioners and analytical assurers, and maintain an audit trail of key decisions.
+- **Success criteria** (with **RED / AMBER / GREEN** indicators) to help teams judge how well that aspect is being met.
+- **Practical guidance** distinguishing between **MUST**, **SHOULD**, and **COULD** expectations.
+
+The level of rigour applied should be proportionate to the project's risk, complexity, and impact—starting with **[🪜 Proportionate QA](./%F0%9F%AA%9C%20Proportionate%20QA.md)** as the first step, alongside clearly defined roles and responsibilities.
+
+## Guidance and Templates
+
+We share supporting guidance alongside standardised templates created by our team to provide a consistent way of logging and recording how we put the quality dimensions into practice. We hope these resources are useful to others, though please note that some references or materials may relate to internal contexts or conventions that may not apply everywhere.
+
+A key resource is the **Quality Assurance Log** (`QA Log_template`, available under Templates). It provides an ongoing record of quality assurance throughout the project lifecycle, helping teams log evidence of how dimensions have been accounted for, record reviews and status, evaluate compliance, identify gaps, signpost supporting evidence, support discussions with commissioners and analytical assurers, and maintain a clear audit trail of key decisions.
 
 # Start Here
 
@@ -24,7 +33,7 @@ A key resource is the **Quality Assurance Log** (DS_xxx- QA Log_), available und
 
 # Governance and Stakeholders
 
-*Make sure the work is legitimate and clearly owned: who commissioned it, who’s involved, what they need, and how you’ll work together. This avoids drift and keeps decisions accountable.  ￼*
+*Make sure the work is legitimate and clearly owned: who commissioned it, who’s involved, what they need, and how you’ll work together. This avoids drift and keeps decisions accountable.*
 
 * [📃 Agreed Commission](./%F0%9F%93%83%20Agreed%20Commission.md)
 * [🙋‍♂️ Roles & Responsibilities](./%F0%9F%99%8B%E2%80%8D%E2%99%82%EF%B8%8F%20Roles%20%26%20Responsibilities.md)
