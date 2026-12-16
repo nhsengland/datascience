@@ -1,1 +1,0 @@
-# DS Quality Framework Templates

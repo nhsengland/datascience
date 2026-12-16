@@ -223,30 +223,29 @@ nav:
   # - Codebases: codebases.md
   - Quality Framework:
     - Quality Framework: qaf/DS Quality Framework.md
-    - DS Quality Framework Templates: qaf/DS Quality Framework Templates.md
-    - ⚖️ Ethics & Fairness: qaf/⚖️ Ethics & Fairness.md
-    - ⚠️ Risk Management: qaf/⚠️ Risk Management.md
-    - 🌐 Community Engagement: qaf/🌐 Community Engagement.md
-    - 👀 Peer Review: qaf/👀 Peer Review.md
-    - 👨‍💻 Coding Quality: qaf/👨‍💻 Coding Quality.md
-    - 💭 Assumptions: qaf/💭 Assumptions.md
-    - 💰Benefits Management: qaf/💰Benefits Management.md
-    - 💻 Tools and Environment: qaf/💻 Tools and Environment.md
-    - 📃 Agreed Commission: qaf/📃 Agreed Commission.md
-    - 📊 Data: qaf/📊 Data.md
-    - 📋 User Requirements: qaf/📋 User Requirements.md
-    - 📖 Documentation: qaf/📖 Documentation.md
-    - 📣 Communication & Marketing: qaf/📣 Communication & Marketing.md
-    - 📦 Project Closure: qaf/📦 Project Closure.md
-    - 🔎 Transparency: qaf/🔎 Transparency.md
-    - 🔐 Information Governance: qaf/🔐 Information Governance.md
-    - 🗺️ Roadmap: qaf/🗺️ Roadmap.md
-    - 🙋‍♂️ Roles & Responsibilities: qaf/🙋‍♂️ Roles & Responsibilities.md
-    - 🛠️ Resourcing & Skills: qaf/🛠️ Resourcing & Skills.md
-    - 🤝 Stakeholder Engagement: qaf/🤝 Stakeholder Engagement.md
-    - 🧑‍🏫 Lessons Learned: qaf/🧑‍🏫 Lessons Learned.md
-    - 🧪 Approach & Methodology: qaf/🧪 Approach & Methodology.md
     - 🪜 Proportionate QA: qaf/🪜 Proportionate QA.md
+    - 📃 Agreed Commission: qaf/📃 Agreed Commission.md
+    - 📋 User Requirements: qaf/📋 User Requirements.md
+    - 🙋‍♂️ Roles & Responsibilities: qaf/🙋‍♂️ Roles & Responsibilities.md
+    - 🤝 Stakeholder Engagement: qaf/🤝 Stakeholder Engagement.md
+    - 🛠️ Resourcing & Skills: qaf/🛠️ Resourcing & Skills.md
+    - 🗺️ Roadmap: qaf/🗺️ Roadmap.md
+    - 💰Benefits Management: qaf/💰Benefits Management.md
+    - ⚠️ Risk Management: qaf/⚠️ Risk Management.md
+    - 💭 Assumptions: qaf/💭 Assumptions.md
+    - 🔐 Information Governance: qaf/🔐 Information Governance.md
+    - ⚖️ Ethics & Fairness: qaf/⚖️ Ethics & Fairness.md
+    - 📊 Data: qaf/📊 Data.md
+    - 💻 Tools and Environment: qaf/💻 Tools and Environment.md
+    - 🧪 Approach & Methodology: qaf/🧪 Approach & Methodology.md
+    - 👨‍💻 Coding Quality: qaf/👨‍💻 Coding Quality.md
+    - 📖 Documentation: qaf/📖 Documentation.md
+    - 👀 Peer Review: qaf/👀 Peer Review.md
+    - 🔎 Transparency: qaf/🔎 Transparency.md
+    - 📣 Communication & Marketing: qaf/📣 Communication & Marketing.md
+    - 🌐 Community Engagement: qaf/🌐 Community Engagement.md
+    - 🧑‍🏫 Lessons Learned: qaf/🧑‍🏫 Lessons Learned.md
+    - 📦 Project Closure: qaf/📦 Project Closure.md
     - Guidance:
       - Guidance: qaf/guidance/guidance.md
       - Assumptions Log Guide: qaf/guidance/Assumptions Log Guide.md
@@ -255,23 +254,22 @@ nav:
       - Risk Log Guide: qaf/guidance/Risk Log Guide.md
       - Role Descriptions Guide: qaf/guidance/Role Descriptions Guide.md
     - Templates:
-      - Assumptions Log_template: qaf/templates/Assumptions Log_template.md
-      - BAU_template: qaf/templates/BAU_template.md
-      - Comms & Marketing_template: qaf/templates/Comms & Marketing_template.md
       - DS Quality Framework Templates: qaf/templates/DS Quality Framework Templates.md
-      - DS Quality Framework Templates_template: qaf/templates/DS Quality Framework Templates_template.md
-      - Data Hazards_template: qaf/templates/Data Hazards_template.md
-      - Data_template: qaf/templates/Data_template.md
-      - Documents_template: qaf/templates/Documents_template.md
-      - Information Governance_template: qaf/templates/Information Governance_template.md
-      - Lessons Learnt_template: qaf/templates/Lessons Learnt_template.md
-      - Model Card -Model Name_template: qaf/templates/Model Card -Model Name_template.md
-      - Project closure_template: qaf/templates/Project closure_template.md
-      - QA Log_template: qaf/templates/QA Log_template.md
-      - Risk Log_template: qaf/templates/Risk Log_template.md
-      - Roadmap_template: qaf/templates/Roadmap_template.md
-      - Scope_template: qaf/templates/Scope_template.md
-      - Stakeholders_template: qaf/templates/Stakeholders_template.md
+      - QA Log template: qaf/templates/QA Log_template.md
+      - Scope template: qaf/templates/Scope_template.md
+      - Stakeholders template: qaf/templates/Stakeholders_template.md
+      - Roadmap template: qaf/templates/Roadmap_template.md
+      - Risk Log template: qaf/templates/Risk Log_template.md
+      - Assumptions Log template: qaf/templates/Assumptions Log_template.md
+      - Information Governance template: qaf/templates/Information Governance_template.md
+      - Data template: qaf/templates/Data_template.md
+      - Data Hazards template: qaf/templates/Data Hazards_template.md
+      - Documents template: qaf/templates/Documents_template.md
+      - Model Card template: qaf/templates/Model Card -Model Name_template.md
+      - Comms & Marketing template: qaf/templates/Comms & Marketing_template.md
+      - Lessons Learnt template: qaf/templates/Lessons Learnt_template.md
+      - BAU template: qaf/templates/BAU_template.md
+      - Project closure template: qaf/templates/Project closure_template.md
   - Useful links: useful_links.md
   - Site Info: meta_page.md
 theme:
