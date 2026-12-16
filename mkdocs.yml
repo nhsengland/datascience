@@ -219,8 +219,6 @@ nav:
       - Forecasting NHS 111 and 999 call volumes: mres/20-mckenna-martha-nhs-england.md
   - Articles:
     - articles/index.md
-  - Playbooks: playbooks.md
-  # - Codebases: codebases.md
   - Quality Framework:
     - Quality Framework: qaf/DS Quality Framework.md
     - 🪜 Proportionate QA: qaf/🪜 Proportionate QA.md
@@ -270,6 +268,8 @@ nav:
       - Lessons Learnt template: qaf/templates/Lessons Learnt_template.md
       - BAU template: qaf/templates/BAU_template.md
       - Project closure template: qaf/templates/Project closure_template.md
+  - Playbooks: playbooks.md
+  # - Codebases: codebases.md
   - Useful links: useful_links.md
   - Site Info: meta_page.md
 theme:
