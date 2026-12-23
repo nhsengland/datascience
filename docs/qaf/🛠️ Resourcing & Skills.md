@@ -2,7 +2,7 @@
 
 *Projects require a team with the right skills and sufficient capacity to deliver to time, quality and scope.*
 
-***Success Criteria:** Team resources and skills are appropriate, available, and balanced for project needs.*
+**Success Criteria:** Team resources and skills are appropriate, available, and balanced for project needs.
 
 * **RED:** Team lacks key skills or capacity.
 * **AMBER:** The team partially meets the resource and skills required to deliver the project, with some gaps or imbalances.

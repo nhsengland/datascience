@@ -1,12 +1,12 @@
 # DS Quality Framework
 
-## Our Story and Purpose
+### Our Story and Purpose
 
 We have developed this framework over time to provide a practical, single point of reference for quality assurance throughout all stages of a data science project. It draws heavily on the principles of *The Aqua Book* and wider public-sector analytical standards, adapted specifically for the realities of data science such as iterative development, complex data pipelines, reproducibility, transparency, and responsible use of models and algorithms.
 
 While it grew out of our own team's work, our aspiration is that it is useful to anyone across the NHS working on data science projects, whether you are leading a full end-to-end build, running an analytical piece of work, or supporting delivery in a wider team.
 
-## How the Framework Works
+### How the Framework Works
 
 The framework is organised around **23 quality assurance dimensions** grouped across the project lifecycle below. Each dimension has its own page setting out:
 
@@ -15,7 +15,7 @@ The framework is organised around **23 quality assurance dimensions** grouped ac
 
 The level of rigour applied should be proportionate to the project's risk, complexity, and impact—starting with **[🪜 Proportionate QA](./%F0%9F%AA%9C%20Proportionate%20QA.md)** as the first step, alongside clearly defined roles and responsibilities.
 
-## Guidance and Templates
+### Guidance and Templates
 
 We share supporting guidance alongside standardised templates created by our team to provide a consistent way of logging and recording how we put the quality dimensions into practice. We hope these resources are useful to others, though please note that some references or materials may relate to internal contexts or conventions that may not apply everywhere.
 
@@ -25,13 +25,13 @@ A key resource is the **Quality Assurance Log** (`QA Log_template`, available un
 
 It involves selecting well-justified approaches, applying consistent standards, conducting critical peer reviews, and verifying that all processes are correctly implemented. It validates that the final outputs effectively address the original problem and meet stakeholder needs, and provides a structure in which we can operate ethically and safely, continually build our good practice, and enhance our impact.
 
-# Start Here
+## Start Here
 
 *Pick the right amount of assurance for the job. This keeps effort proportionate to the project’s risk, complexity and impact.*
 
 * [🪜 Proportionate QA](./%F0%9F%AA%9C%20Proportionate%20QA.md)
 
-# Governance and Stakeholders
+## Governance and Stakeholders
 
 *Make sure the work is legitimate and clearly owned: who commissioned it, who’s involved, what they need, and how you’ll work together. This avoids drift and keeps decisions accountable.*
 
@@ -40,14 +40,14 @@ It involves selecting well-justified approaches, applying consistent standards, 
 * [🤝 Stakeholder Engagement](./%F0%9F%A4%9D%20Stakeholder%20Engagement.md)
 * [📋 User Requirements](./%F0%9F%93%8B%20User%20Requirements.md)
 
-# Legality and Ethics
+## Legality and Ethics
 
 *Work within the rules and do the right thing: secure and lawful use of data, and fair, responsible methods and outputs. This builds trust and protects people.*
 
 * [🔐 Information Governance](./%F0%9F%94%90%20Information%20Governance.md)
 * [⚖️ Ethics & Fairness](./%E2%9A%96%EF%B8%8F%20Ethics%20%26%20Fairness.md)
 
-# Resources needed for delivery
+## Resources needed for delivery
 
 *Set the team up to succeed: the right skills, data access, and tools to deliver reliably and on time.*
 
@@ -55,7 +55,7 @@ It involves selecting well-justified approaches, applying consistent standards, 
 * [📊 Data](./%F0%9F%93%8A%20Data.md)
 * [💻 Tools and Environment](./%F0%9F%92%BB%20Tools%20and%20Environment.md)
 
-# Analysis, Validation & Verification
+## Analysis, Validation & Verification
 
 *Choose sound methods and implement them well. Taken together these processes validate that we are addressing the real problem and verify that we're doing it correctly.*
 
@@ -64,7 +64,7 @@ It involves selecting well-justified approaches, applying consistent standards, 
 * [👨‍💻 Coding Quality](./%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20Coding%20Quality.md)
 * [👀 Peer Review](./%F0%9F%91%80%20Peer%20Review.md)
 
-# Documentation, Dissemination & Impact
+## Documentation, Dissemination & Impact
 
 *Make the work understandable, visible and useful: clear docs, transparent methods, and communication that helps people apply the results.*
 
@@ -73,7 +73,7 @@ It involves selecting well-justified approaches, applying consistent standards, 
 * [📖 Documentation](./%F0%9F%93%96%20Documentation.md)
 * [🔎 Transparency](./%F0%9F%94%8E%20Transparency.md)
 
-# Project management & Continuous Improvement
+## Project management & Continuous Improvement
 
 *Plan but remain agile. Manage risks, learn as you go, and close down well so others can pick up and reuse.*
 
@@ -84,7 +84,7 @@ It involves selecting well-justified approaches, applying consistent standards, 
 
 ---
 
-# References
+## References
 
 * [The Aqua Book (guidance on producing quality analysis for government)](https://www.gov.uk/guidance/the-aqua-book)
 
