@@ -18,12 +18,12 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| MUST | * Critical assumptions supporting the analysis are recorded - including relating to Data, Methodology, User Requirements, Future Use, Legality/Ethics/Fairness. |
-| MUST | * Assumptions most likely to impact on outputs / subsequent decision making are prioritised for validation. |
-| MUST | * The strengths and limitations of the project’s outputs and potential impact of any assumptions are clearly explained and understood by the product owner or any users, as required. |
-| MUST | * There is a culture of calling out assumptions and ensuring they are logged and/or evidenced appropriately - recognising that making assumptions is a necessary part of any modelling / analysis work. |
-| MUST | * If the project is supporting decision-making, there is an up to date [Assumptions Log](./guidance/Assumptions%20Log%20Guide.md). |
-| SHOULD | * There are regular opportunities for stakeholders to challenge whether the assumptions seem appropriate. |
+| MUST | Critical assumptions supporting the analysis are recorded - including relating to Data, Methodology, User Requirements, Future Use, Legality/Ethics/Fairness. |
+| MUST | Assumptions most likely to impact on outputs / subsequent decision making are prioritised for validation. |
+| MUST | The strengths and limitations of the project’s outputs and potential impact of any assumptions are clearly explained and understood by the product owner or any users, as required. |
+| MUST | There is a culture of calling out assumptions and ensuring they are logged and/or evidenced appropriately - recognising that making assumptions is a necessary part of any modelling / analysis work. |
+| MUST | If the project is supporting decision-making, there is an up to date [Assumptions Log](./guidance/Assumptions%20Log%20Guide.md). |
+| SHOULD | There are regular opportunities for stakeholders to challenge whether the assumptions seem appropriate. |
 
 #### Supporting guidance:
 

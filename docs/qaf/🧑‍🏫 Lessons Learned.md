@@ -18,7 +18,7 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| SHOULD | * At project initiation there is specific consideration of what can be learnt from previous work that could be applied in this project. |
-| SHOULD | * There is a process for continuous improvement and learning through the project. |
-| SHOULD | * There is a dedicated session and formal capture of lessons learned at project completion including all team members. |
-| SHOULD | * Where lessons are relevant beyond immediate project they are fed into relevant processes (e.g. updating guidance, tasking Function Teams, escalating to SMT). |
+| SHOULD | At project initiation there is specific consideration of what can be learnt from previous work that could be applied in this project. |
+| SHOULD | There is a process for continuous improvement and learning through the project. |
+| SHOULD | There is a dedicated session and formal capture of lessons learned at project completion including all team members. |
+| SHOULD | Where lessons are relevant beyond immediate project they are fed into relevant processes (e.g. updating guidance, tasking Function Teams, escalating to SMT). |

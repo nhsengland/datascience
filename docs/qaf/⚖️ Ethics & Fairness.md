@@ -12,7 +12,7 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| SHOULD | * Work through the resources on the Ethics Hub _(internal Confluence link)_ page, covering:  <br>- **Fairness** - How have you or how will you ensure that your project/tool/product/algorithm is accessible, equitable and inclusive?  <br>- **Transparency** - Have you ensured that, or do you have a plan to make, your work visible and explainable?  <br>- **Value-adding** - How have you or how will you ensure that your project/tool/product/algorithm adds value and has clear benefits whilst respecting human-autonomy and the environment?  <br>- **Reliable** - Is your project/tool/product/algorithm accurate, consistent and reliable? |
+| SHOULD | Work through the resources on the Ethics Hub _(internal Confluence link)_ page, covering:<ul><li><strong>Fairness</strong> - How have you or how will you ensure that your project/tool/product/algorithm is accessible, equitable and inclusive?</li><li><strong>Transparency</strong> - Have you ensured that, or do you have a plan to make, your work visible and explainable?</li><li><strong>Value-adding</strong> - How have you or how will you ensure that your project/tool/product/algorithm adds value and has clear benefits whilst respecting human-autonomy and the environment?</li><li><strong>Reliable</strong> - Is your project/tool/product/algorithm accurate, consistent and reliable?</li></ul> |
 | SHOULD | Complete an Ethics Statement using resources on the Ethics Hub _(internal Confluence link)_ page |
 | SHOULD | Complete a Data Hazards Assessment _(internal Confluence link)_, and ensure any identified risks/issues are logged and acted upon where necessary. |
 

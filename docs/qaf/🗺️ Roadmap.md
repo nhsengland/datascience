@@ -19,12 +19,12 @@ A roadmap is a realistic, flexible, up-to-date plan that provides structure for 
 
 | MSC | Good Practice |
 | --- | --- |
-| MUST | * There is a baseline plan for delivering user requirements shared with stakeholders at start of the project. |
-| MUST | * There is a culture of healthy challenge between customer and delivery team to ensure expectations around delivery times / resource requirements are realistic. |
-| SHOULD | * The roadmap and timelines are amended where necessary, and these changes are recorded and communicated to ensure that all key stakeholders are aligned on the delivery timeline |
-| SHOULD | * Roadmap is kept in a readily shareable visual form (e.g. 'plan on a page' gantt chart) for easy sharing with stakeholders. |
-| SHOULD | * Keep it high level - use Jira or other kanban / agile tool for task level project management. The roadmap is primarily for stakeholder alignment, keeping an eye on the big picture and supporting Business Planning Cycle discussions. |
-| COULD | * Utilise point estimation and burn-down charts in Jira to keep on top of team velocity and update delivery timelines accordingly, aiming for increasing accuracy of delivery forecasts. |
+| MUST | There is a baseline plan for delivering user requirements shared with stakeholders at start of the project. |
+| MUST | There is a culture of healthy challenge between customer and delivery team to ensure expectations around delivery times / resource requirements are realistic. |
+| SHOULD | The roadmap and timelines are amended where necessary, and these changes are recorded and communicated to ensure that all key stakeholders are aligned on the delivery timeline |
+| SHOULD | Roadmap is kept in a readily shareable visual form (e.g. 'plan on a page' gantt chart) for easy sharing with stakeholders. |
+| SHOULD | Keep it high level - use Jira or other kanban / agile tool for task level project management. The roadmap is primarily for stakeholder alignment, keeping an eye on the big picture and supporting Business Planning Cycle discussions. |
+| COULD | Utilise point estimation and burn-down charts in Jira to keep on top of team velocity and update delivery timelines accordingly, aiming for increasing accuracy of delivery forecasts. |
 
 #### Supporting guidance:
 

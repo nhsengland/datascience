@@ -14,9 +14,9 @@ Projects of high maturity will benefit from discussion with other leaders within
 
 | MSC | Good Practice |
 | --- | --- |
-| SHOULD | * Relevant networks,  communities of practice and/or centres of excellence have been identified, and considered for potential for collaboration / engagement. * Engagement could simply be seeking to learn from their published good practice. * Consider engaging with communities that would be interested in or are doing similar work to your project. |
-| SHOULD | * Plan developed - with clarity on the level and mode of engagement for target networks. |
-| COULD | * Active participation in network activities, pro-active sharing of learning from this project with network. |
+| SHOULD | <ul><li>Relevant networks, communities of practice and/or centres of excellence have been identified, and considered for potential for collaboration / engagement.</li><li>Engagement could simply be seeking to learn from their published good practice.</li><li>Consider engaging with communities that would be interested in or are doing similar work to your project.</li></ul> |
+| SHOULD | Plan developed - with clarity on the level and mode of engagement for target networks. |
+| COULD | Active participation in network activities, pro-active sharing of learning from this project with network. |
 
 #### Examples
 

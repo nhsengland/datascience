@@ -18,14 +18,14 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| MUST | * Establish what IG documentation is necessary-  for example a  Data Protection Impact Assessment. |
-| MUST | * Take steps to complete necessary IG documentation. |
-| MUST | * Have a culture of openness around errors and near misses, for example by reporting data breaches. |
-| MUST | * Comply with any requirements arising from patient opt-out |
-| MUST | * Use sensitive and/or confidential personal data only when necessary, and to the minimum necessary, documenting requirements for such use. Completing a DPIA will require documentation of such consideration. |
-| MUST | * Ensure all team members are up-to-date with mandatory e-learning regarding data use. |
-| SHOULD | * Engage with Information Asset Owner for each data asset to gain approval for  project’s specific use. |
-| SHOULD | * Consider if the project will create a new asset i.e., a new data set requiring an IAO. |
+| MUST | Establish what IG documentation is necessary- for example a Data Protection Impact Assessment. |
+| MUST | Take steps to complete necessary IG documentation. |
+| MUST | Have a culture of openness around errors and near misses, for example by reporting data breaches. |
+| MUST | Comply with any requirements arising from patient opt-out |
+| MUST | Use sensitive and/or confidential personal data only when necessary, and to the minimum necessary, documenting requirements for such use. Completing a DPIA will require documentation of such consideration. |
+| MUST | Ensure all team members are up-to-date with mandatory e-learning regarding data use. |
+| SHOULD | Engage with Information Asset Owner for each data asset to gain approval for project’s specific use. |
+| SHOULD | Consider if the project will create a new asset i.e., a new data set requiring an IAO. |
 
 #### Supporting guidance
 

@@ -22,13 +22,13 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| MUST | * Any project close-down / transition activities are identified and completed - working through the Project Closure template. |
-| MUST | * Model/analyses/pipelines should be stored in accordance with current departmental guidelines. |
-| MUST | * Final QA meeting held with no outstanding actions. |
-| MUST | * QA sign-off shared with customer. |
-| MUST | * Final hand-over to customer documented. |
-| MUST | * Ensure documentation of all standard BAU processes using the BAU template. Store more detailed documentation in sensible, easily accessible place |
-| MUST | * Document and agree an SLA with any collaborating teams, as required. Guidance on how to do this can be found [here](./guidance/SLA%20guidance.md) in the QP Hub. |
-| MUST | * Create or update project KERs using the Comms and Marketing template |
-| MUST | * Complete any admin activities on e.g. Confluence and our website, to properly archive your project |
-| SHOULD | * Do a final sweep & collective brain dump to identify any further knowledge which should be captured for potential reusability / learning. Consider both:  <br>- Explicit knowledge: Documented information like code, models, methodologies, best practices, research findings, project documentation, data dictionaries, API specifications, and reproducible pipelines.  <br>- Tacit knowledge: Undocumented insights, experiences, intuitions, and "know-how" gained by individual data scientists through practice, problem-solving, and domain expertise. While it is harder to pass on, transferral can be achieved by holding regular knowledge-sharing, logging 'common pitfalls', 'top tips' for datasets and platforms, use of pair programming for direct experience transfer, etc. |
+| MUST | Any project close-down / transition activities are identified and completed - working through the Project Closure template. |
+| MUST | Model/analyses/pipelines should be stored in accordance with current departmental guidelines. |
+| MUST | Final QA meeting held with no outstanding actions. |
+| MUST | QA sign-off shared with customer. |
+| MUST | Final hand-over to customer documented. |
+| MUST | Ensure documentation of all standard BAU processes using the BAU template. Store more detailed documentation in sensible, easily accessible place |
+| MUST | Document and agree an SLA with any collaborating teams, as required. Guidance on how to do this can be found [here](./guidance/SLA%20guidance.md) in the QP Hub. |
+| MUST | Create or update project KERs using the Comms and Marketing template |
+| MUST | Complete any admin activities on e.g. Confluence and our website, to properly archive your project |
+| SHOULD | Do a final sweep & collective brain dump to identify any further knowledge which should be captured for potential reusability / learning. Consider both:<ul><li><strong>Explicit knowledge:</strong> Documented information like code, models, methodologies, best practices, research findings, project documentation, data dictionaries, API specifications, and reproducible pipelines.</li><li><strong>Tacit knowledge:</strong> Undocumented insights, experiences, intuitions, and "know-how" gained by individual data scientists through practice, problem-solving, and domain expertise. While it is harder to pass on, transferral can be achieved by holding regular knowledge-sharing, logging 'common pitfalls', 'top tips' for datasets and platforms, use of pair programming for direct experience transfer, etc.</li></ul> |

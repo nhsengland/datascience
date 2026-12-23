@@ -12,9 +12,9 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| MUST | * Evaluate the skill and capacity of the assigned project team relative to the requirements, expected timescale and target quality standard for the project. Identify any mismatch. |
-| MUST | * Where specific upskilling will be needed (e.g. to adopt a new tool or technique) make the identification and completion of relevant training part of the project delivery plan. |
-| MUST | * Where skill or resource shortfalls remain, mitigate by rescoping project deliverables and/or flagging dependencies and risks to customer and senior DS staff. |
-| MUST | * Identify any supplementary skills needed (e.g. project management, data engineering, user research) and plan how these will be sourced. |
-| MUST | * Plan ahead for staff rotations - Specify skill and resource requirements in the Business Planning Cycle. |
-| SHOULD | * Plan ahead for effective hand-overs for changes in staffing:  <br>- Use onboarding and offboarding checklists (e.g. for access to systems).  <br>- Maintain an orientation pack for new starters (this might include commissioning notes, past show & tells, etc.).  <br>- Develop runbooks for critical processes that may need to be handed over.  <br>- Mitigate single points of failure through documentation and cross-training. |
+| MUST | Evaluate the skill and capacity of the assigned project team relative to the requirements, expected timescale and target quality standard for the project. Identify any mismatch. |
+| MUST | Where specific upskilling will be needed (e.g. to adopt a new tool or technique) make the identification and completion of relevant training part of the project delivery plan. |
+| MUST | Where skill or resource shortfalls remain, mitigate by rescoping project deliverables and/or flagging dependencies and risks to customer and senior DS staff. |
+| MUST | Identify any supplementary skills needed (e.g. project management, data engineering, user research) and plan how these will be sourced. |
+| MUST | Plan ahead for staff rotations - Specify skill and resource requirements in the Business Planning Cycle. |
+| SHOULD | Plan ahead for effective hand-overs for changes in staffing:<ul><li>Use onboarding and offboarding checklists (e.g. for access to systems).</li><li>Maintain an orientation pack for new starters (this might include commissioning notes, past show & tells, etc.).</li><li>Develop runbooks for critical processes that may need to be handed over.</li><li>Mitigate single points of failure through documentation and cross-training.</li></ul> |

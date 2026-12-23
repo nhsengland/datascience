@@ -18,12 +18,12 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| MUST | * Identify the commissioner and document their role and what input the project can expect from them, taking into account seniority, time-availability etc. * Ensure that there is clear commissioning ownership throughout the project - including through organisational change, staff moves and/or changes in project priorities. |
-| MUST | * Key stakeholders and their roles and interest in the project have been agreed upon. |
-| SHOULD | * There is a plan for how stakeholders will be involved through project delivery. |
-| SHOULD | * Conduct reviews of your stakeholders to ensure new stakeholders are identified as the project progresses |
-| SHOULD | * There is suitable engagement with relevant SMEs (data, user need, clinical) as relevant throughout the project |
-| SHOULD | * Identify relevant customers for your project   <br>- Categorise the users of the analytical output into groups according to their type of use and data needs.  <br>- Determine a hierarchy of customers, and which groups' needs should be prioritised.  <br>- Maintain a continuous dialogue to update customers on key project milestones and allow for regular reviews that the product meets their desired requirements. |
+| MUST | <ul><li>Identify the commissioner and document their role and what input the project can expect from them, taking into account seniority, time-availability etc.</li><li>Ensure that there is clear commissioning ownership throughout the project - including through organisational change, staff moves and/or changes in project priorities.</li></ul> |
+| MUST | Key stakeholders and their roles and interest in the project have been agreed upon. |
+| SHOULD | There is a plan for how stakeholders will be involved through project delivery. |
+| SHOULD | Conduct reviews of your stakeholders to ensure new stakeholders are identified as the project progresses |
+| SHOULD | There is suitable engagement with relevant SMEs (data, user need, clinical) as relevant throughout the project |
+| SHOULD | Identify relevant customers for your project<ul><li>Categorise the users of the analytical output into groups according to their type of use and data needs.</li><li>Determine a hierarchy of customers, and which groups' needs should be prioritised.</li><li>Maintain a continuous dialogue to update customers on key project milestones and allow for regular reviews that the product meets their desired requirements.</li></ul> |
 
 See the [Role Descriptions Guide](./guidance/Role%20Descriptions%20Guide.md) for a detailed explanation of a commissioner and other roles.
 

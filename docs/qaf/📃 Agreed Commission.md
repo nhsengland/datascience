@@ -12,10 +12,10 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| MUST | * Your project must have a named Commissioner who is aware of the project and their role as Commissioner.   *Note: For smaller informal projects, or where work is primarily for Professional Development purposes, it might be that your line manager is the appropriate commissioner.* |
-| MUST | * Formal commission / endorsement / approval of the work is recorded. |
-| SHOULD | * Project appears in relevant D&A / TD project tracking and corporate reporting - e.g. the Book of Work. |
-| SHOULD | * Alignment of the project to the appropriate D&A Pillar / Foundation has been agreed by the relevant Pillar / Foundation owner. |
+| MUST | Your project must have a named Commissioner who is aware of the project and their role as Commissioner. _Note: For smaller informal projects, or where work is primarily for Professional Development purposes, it might be that your line manager is the appropriate commissioner._ |
+| MUST | Formal commission / endorsement / approval of the work is recorded. |
+| SHOULD | Project appears in relevant D&A / TD project tracking and corporate reporting - e.g. the Book of Work. |
+| SHOULD | Alignment of the project to the appropriate D&A Pillar / Foundation has been agreed by the relevant Pillar / Foundation owner. |
 
 **Possible Evidence:**
 

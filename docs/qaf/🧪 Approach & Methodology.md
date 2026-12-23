@@ -12,9 +12,9 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| MUST | * There is sufficient confidence that the chosen methodologies are appropriate for the problem. |
-| SHOULD | * Multiple methods are considered across different stages to build the evidence base that supports the decision-maker throughout the process. * Any changes to the methodological approach are documented and well-founded. |
-| COULD | * Create a light-touch 'Verification and Validation log' capturing assurances from [peer review](./%F0%9F%91%80%20Peer%20Review.md), [code review](./%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20Coding%20Quality.md), and evidence supporting [assumptions](./%F0%9F%92%AD%20Assumptions.md) in one place. |
+| MUST | There is sufficient confidence that the chosen methodologies are appropriate for the problem. |
+| SHOULD | <ul><li>Multiple methods are considered across different stages to build the evidence base that supports the decision-maker throughout the process.</li><li>Any changes to the methodological approach are documented and well-founded.</li></ul> |
+| COULD | Create a light-touch 'Verification and Validation log' capturing assurances from [peer review](./%F0%9F%91%80%20Peer%20Review.md), [code review](./%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20Coding%20Quality.md), and evidence supporting [assumptions](./%F0%9F%92%AD%20Assumptions.md) in one place. |
 
 ##### Potential Evidence
 
