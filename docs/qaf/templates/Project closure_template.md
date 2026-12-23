@@ -1,4 +1,4 @@
-# DS_xxx: Project closure_
+# Project closure
 
 The goal of this page is to provide a clear end point for a project with links to relevant documentation and information. The closure checklist provides suggested activities and admin tasks to complete when closing the project.
 

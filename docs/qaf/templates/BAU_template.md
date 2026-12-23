@@ -1,4 +1,4 @@
-# DS_xxx: BAU_
+# BAU
 
 > **Info:**
 >

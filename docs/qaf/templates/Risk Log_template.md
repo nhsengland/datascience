@@ -1,4 +1,4 @@
-# DS_xxx: Risk Log_
+# Risk Log
 
 > **Info:**
 >
@@ -13,8 +13,6 @@
 > Maintaining a risk log is **mandatory for all projects**, to support consistency, oversight and effective quality assurance. The level of detail and frequency of review should be proportionate to the project, with expectations set by the assigned Quality Assurer.
 
 ## Risks & Issues Log
-
-Guidance
 
 ## Table explainer
 
@@ -101,4 +99,3 @@ Guidance
 | 1 |  |  |  |  |  |  |  |  |
 | 2 |  |  |  |  |  |  |  |  |
 
-##

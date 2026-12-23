@@ -1,4 +1,4 @@
-# DS_xxx: Roadmap_
+# Roadmap
 
 ## Project Roadmap
 
@@ -12,15 +12,14 @@
 >
 > Developing and maintaining a Roadmap and tracking delivery of high level objectives is an [essential part](../%F0%9F%97%BA%EF%B8%8F%20Roadmap.md) of delivering a [quality data science](../DS%20Quality%20Framework.md) project.
 
-Roadmap Guidance
 
 ### Table explainer
 
 |  |  |
 | --- | --- |
-| Quarter | Usually we will plan out roadmaps at a quarterly granularity aligned to the Business Planning Cycle.  Content for more distant quarters might be incomplete, tentative or not yet agreed in which case mark them '*indicative*'. |
+| Quarter | Usually we will plan out roadmaps at a quarterly granularity aligned to the Business Planning Cycle.<br>Content for more distant quarters might be incomplete, tentative or not yet agreed in which case mark them '*indicative*'. |
 | TRL (end of Qtr) | What overall Technical Readiness Level+Guide) are you aiming to reach at the end of the Quarter? |
-| Workstreams | Optional - create a column for each distinct workstream if this adds helpful organisation to your roadmap.  Workstreams might align to Epics used in Jira.  Examples: Data Access & Familiarisation; Model Build; Customer Engagement; Front End.  Smaller projects might just have one workstream.  Within each cell: a short goal line plus 2–4 key deliverables / milestones. Goals can convey overall ambition (e.g. 'improve model performance'). Deliverables should be specific and concrete (e.g. 'develop XGBoost model and produce a report on performance'). |
+| Workstreams | Optional - create a column for each distinct workstream if this adds helpful organisation to your roadmap. Workstreams might align to Epics used in Jira.<br>Examples: Data Access & Familiarisation; Model Build; Customer Engagement; Front End.<br>Smaller projects might just have one workstream.<br>Within each cell: a short goal line plus 2–4 key deliverables / milestones.<br>Goals can convey overall ambition (e.g. 'improve model performance'). Deliverables should be specific and concrete (e.g. 'develop XGBoost model and produce a report on performance'). |
 
 This table always reflects the **current agreed roadmap.**
 
@@ -45,7 +44,6 @@ Title it with a version number and the date confirmed - as per the Version Histo
 >
 > Rebaselined roadmaps should be confirmed with senior stakeholders.
 
-Change Log Guidance
 
 ### Table explainer
 
@@ -75,13 +73,12 @@ Change Log Guidance
 >
 > Dependencies may involve additional stakeholders, requiring specific management.
 
-Dependencies Guidance
 
 ### Table explainer
 
 |  |  |
 | --- | --- |
-| **Description** | * *In order to complete X we require Y*   or   * *If Y does not occur, then Z* |
+| **Description** | *In order to complete X we require Y*   or   *If Y does not occur, then Z* |
 | **Importance** | VERY LOW → VERY HIGH | Assess the relative importance of the of the dependency to delivery of project objectives.  Use a scale appropriate to your project's context - the purpose is to support prioritisation so use the full range. |
 | COMPLETE | Dependency has now been removed (e.g. through delivery of required component / completion of required action).  Do not mark COMPLETE if there is (for example) an ongoing maintenance requirement. |
 | UNKNOWN | Not yet determined (there should be an associated follow-up action to understand impact) |

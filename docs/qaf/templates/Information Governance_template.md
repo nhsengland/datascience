@@ -1,8 +1,14 @@
-# DS_xxx: Information Governance_
+# Information Governance
 
-|  |  |
-| --- | --- |
-| This template helps Lead Analysts to evidence that key aspects of Information Governance (IG) have been considered and addressed for their data science projects. The completed document serves as both an internal assurance record and a reference point for ongoing IG compliance throughout the project lifecycle. | **IG Status** <span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">Not started</span> / <span style="background-color:#dff0d8;color:#3c763d;padding:2px 8px;border-radius:4px;font-weight:bold">cOMPLETE</span> / <span style="background-color:#fcf8e3;color:#8a6d3b;padding:2px 8px;border-radius:4px;font-weight:bold">In progress</span> |
+This template helps Lead Analysts to evidence that key aspects of Information Governance (IG) have been considered and addressed for their data science projects. The completed document serves as both an internal assurance record and a reference point for ongoing IG compliance throughout the project lifecycle.
+
+**IG Status**
+
+<span style="background-color:#f2dede;color:#a94442;padding:2px 8px;border-radius:4px;font-weight:bold">Not started</span>
+
+<span style="background-color:#dff0d8;color:#3c763d;padding:2px 8px;border-radius:4px;font-weight:bold">Complete</span>
+
+<span style="background-color:#fcf8e3;color:#8a6d3b;padding:2px 8px;border-radius:4px;font-weight:bold">In progress</span>
 
 | Legal Basis |
 | --- |

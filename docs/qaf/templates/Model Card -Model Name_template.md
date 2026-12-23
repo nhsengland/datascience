@@ -1,4 +1,4 @@
-# DS_xxx: Model Card <Model Name>_
+# Model Card <Model Name>
 
 > **Completing this page:**
 >

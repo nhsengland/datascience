@@ -1,4 +1,4 @@
-# DS_xxx: QA Log_
+# QA Log
 
 > **Info:**
 >
@@ -14,7 +14,6 @@
 > * Enable discussions about quality with the Commissioner, the Analytical Assurer, and other stakeholders
 > * Build an audit trail of decisions made through the project lifecycle to assure overall quality
 
-Guidance
 
 ### Table explainer
 
@@ -40,8 +39,6 @@ Guidance
 Refer also to the more detailed RAG guidance for each dimension.
 
 ### Preparing for and running a Quality Assurance meeting
-
-See - **How to run a quality assurance meeting.**
 
 | ID | Dimension | Evidence | RAG | Date reviewed | Recommendations | Updates |
 | --- | --- | --- | --- | --- | --- | --- |

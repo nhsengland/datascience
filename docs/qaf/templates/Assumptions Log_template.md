@@ -1,4 +1,4 @@
-# DS_xxx: Assumptions Log_
+# Assumptions Log
 
 > **Info:**
 >
@@ -11,8 +11,6 @@
 > Maintaining a complete and up-to-date assumptions log is an [essential part](../%F0%9F%92%AD%20Assumptions.md) of delivering a [quality data science](../DS%20Quality%20Framework.md) project.
 
 ## Assumptions Log
-
-Guidance
 
 [Assumptions Log Guide](../guidance/Assumptions%20Log%20Guide.md)
 

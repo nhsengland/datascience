@@ -1,4 +1,4 @@
-# DS_xxx: Data Hazards_
+# Data Hazards
 
 |  | Lacks community involvement | Reinforces existing bias | Difficult to understand | Automates decision making | High environmental impact | Ranks or classifies people | Risk to privacy | Capable of direct harm | Lacks informed consent | Danger of misuse |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

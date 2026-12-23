@@ -1,4 +1,4 @@
-# DS_xxx: Scope
+# Scope
 
 > **Info:**
 >
@@ -14,7 +14,6 @@
 
 ### Overarching objective(s)
 
-Guidance
 > **Info:**
 >
 > What is the overall driving purpose of this project - what does it need to deliver, for who, and why?
@@ -31,7 +30,6 @@ Guidance
 
 ### Specific requirements
 
-Guidance
 > **Info:**
 >
 > The MoSCoW method is a light touch way to clarify and prioritise requirements.  We will generally look to time-box delivery of phases of projects within the Business Planning Cycle. So be disciplined in restricting 'Must' deliverables to those we have confidence in delivering within the current time box.
@@ -44,7 +42,6 @@ Guidance
 
 ### Deliverables
 
-Guidance
 > **Info:**
 >
 > What physical artefacts will the project deliver? This is how the requirements above will be manifested. For example: A dashboard on FDP, A pipeline in DAE handed over to Data Management BAU, a methodological report in a Word document, an open GitHub repository.
@@ -56,7 +53,6 @@ Guidance
 
 ### Sign-off
 
-Guidance
 > **Info:**
 >
 > Ensure that you have shared the agreed scope (and any major changes) with your commissioner.
@@ -69,4 +65,3 @@ Guidance
 | --- | --- | --- |
 |  |  |  |
 
-Version history

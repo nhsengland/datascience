@@ -1,4 +1,4 @@
-# DS_xxx: Lessons Learnt_
+# Lessons Learnt
 
 The goal of this page is to capture lessons learned throughout the project lifecycle, including at project closure. This will help improve product development, future project activities and user expectations. A final lessons learned retrospective at project closure should include a review of this log, along with any additional ideas.
 
