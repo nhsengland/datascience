@@ -72,16 +72,15 @@ More locally, you should consider types of risk which could impact the successfu
 
 For a technical project, these are likely to include:
 
-|  |  |
-| --- | --- |
 | **Risk type** | **Mitigations** |
-| Uncertainty in estimations | * Elaboration of tasks * Requirements discovery: e.g. tech spikes * Communicate uncertainty to stakeholders * Record [assumptions](../%F0%9F%92%AD%20Assumptions.md) |
-| Uncertainty of scope | * Obtain early sign-off on requirements * Agile methodology / Frequent releases * Frequent stakeholder engagement to refine scope |
-| Lack of stakeholder support | * Stakeholder matrix and engagement plan * Ownership and responsibilities of each stakeholder made explicit from the outset * Decisions documented and signed off |
-| External dependences | * Early identification of external dependencies * Ownership of dependencies agreed * If an external resource is required, their commitment should be allocated and agreed |
-| Inadequate tools / data | * Identification of software tools required and associated support * Identification of data access required * Early exploration of data sources to assess quality |
-| Poor quality code | * Coding standards framework * Code reviews * Code testing * The open code publication checklist should be followed to ensure no publication of personal data, etc. |
-| Poor productivity | * Planning for absence: leave etc * Planning with other projects competing for same resource * Planning for downtime while waiting on external dependencies |
+| --- | --- |
+| Uncertainty in estimations | <ul><li>Elaboration of tasks</li><li>Requirements discovery: e.g. tech spikes</li><li>Communicate uncertainty to stakeholders</li><li>Record [assumptions](../%F0%9F%92%AD%20Assumptions.md)</li></ul> |
+| Uncertainty of scope | <ul><li>Obtain early sign-off on requirements</li><li>Agile methodology / Frequent releases</li><li>Frequent stakeholder engagement to refine scope</li></ul> |
+| Lack of stakeholder support | <ul><li>Stakeholder matrix and engagement plan</li><li>Ownership and responsibilities of each stakeholder made explicit from the outset</li><li>Decisions documented and signed off</li></ul> |
+| External dependences | <ul><li>Early identification of external dependencies</li><li>Ownership of dependencies agreed</li><li>If an external resource is required, their commitment should be allocated and agreed</li></ul> |
+| Inadequate tools / data | <ul><li>Identification of software tools required and associated support</li><li>Identification of data access required</li><li>Early exploration of data sources to assess quality</li></ul> |
+| Poor quality code | <ul><li>Coding standards framework</li><li>Code reviews</li><li>Code testing</li><li>The open code publication checklist should be followed to ensure no publication of personal data, etc.</li></ul> |
+| Poor productivity | <ul><li>Planning for absence: leave etc</li><li>Planning with other projects competing for same resource</li><li>Planning for downtime while waiting on external dependencies</li></ul> |
 
 ## **Guidance for the risk log**
 
