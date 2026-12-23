@@ -25,7 +25,6 @@ The level of quality assurance must be proportional to the complexity of the pro
 
 #### Supporting guidance:
 
-How to run an Analytical Quality Assurance Meeting _(internal Confluence link)_
 
 [Introduction to Quality Assurance](./guidance/Introduction%20to%20Quality%20Assurance.md)
 

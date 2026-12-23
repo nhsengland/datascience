@@ -29,7 +29,6 @@
 
 #### Supporting guidance
 
-* IG in NHS England _(internal Confluence link)_
 * [Caldicott principles](https://www.gov.uk/government/publications/the-caldicott-principles)
 * [Transformation Directorate IG Guidance - Artificial Intelligence](https://transform.england.nhs.uk/information-governance/guidance/artificial-intelligence/)
 * [NHSE Data Protection Policy](https://nhs.sharepoint.com/sites/NationalPolicyRepository/SitePages/NHSE%20policies/Data%20Protection%20Policy.aspx)

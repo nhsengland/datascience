@@ -29,7 +29,7 @@ Then you should consider risks that could prevent you from delivering your proje
 
 ## **Risks to the wider organisation**
 
-There are several categories of risk to consider. (copied from Risk management process.pdf).   
+There are several categories of risk to consider.   
 
 Your project is unlikely to have many of these. But in a Data Science project, you'll probably be handling data! So as a minimum you should log a risk about Information Governance/Data Security, explaining the precautions you'll take when you handle data.
 
@@ -124,9 +124,7 @@ You just need a score here, use **very low / low / medium / high / very high**
 So for the example above:
 
 * how **likely** is it that new team members are not familiar with the modelling technique?very low / low / medium / high / very high
-* how bad an **impact** would the resulting delay have to the project? very low / low / medium / high / very high
-
-Official scoring thresholds can be found on pages 20-26 of this guidance: Risk management process.pdf. But these are applicable to wider organisational risks.   
+* how bad an **impact** would the resulting delay have to the project? very low / low / medium / high / very high  
 
 For the purpose of scoring risks within your project, you can just define your own scoring criteria, relative to the other risks in your project.
 

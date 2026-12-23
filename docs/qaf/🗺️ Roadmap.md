@@ -25,7 +25,3 @@ A roadmap is a realistic, flexible, up-to-date plan that provides structure for 
 | SHOULD | Roadmap is kept in a readily shareable visual form (e.g. 'plan on a page' gantt chart) for easy sharing with stakeholders. |
 | SHOULD | Keep it high level - use Jira or other kanban / agile tool for task level project management. The roadmap is primarily for stakeholder alignment, keeping an eye on the big picture and supporting Business Planning Cycle discussions. |
 | COULD | Utilise point estimation and burn-down charts in Jira to keep on top of team velocity and update delivery timelines accordingly, aiming for increasing accuracy of delivery forecasts. |
-
-#### Supporting guidance:
-
-Technology Readiness Levels (TRLs) Guide _(internal Confluence link)_+Guide)
