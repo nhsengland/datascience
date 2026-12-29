@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="t d" font-family="Arial, sans-serif">
+  <title id="t">Three levels of synthetic data fidelity</title>
+  <desc id="d">Low fidelity has the right structure, built from the data specification. Medium fidelity adds realistic relationships between fields, built from published statistics and clinical guidelines. High fidelity has been validated against real data. Low and medium use no real data, so governance is lighter; high fidelity involves real data, so governance is more comprehensive.</desc>
+  <rect width="960" height="400" fill="#ffffff"/>
+  <g>
+    <rect x="20" y="20" width="290" height="300" rx="6" fill="#f0f4f5" stroke="#005eb8" stroke-width="2"/>
+    <rect x="20" y="20" width="290" height="56" rx="6" fill="#005eb8"/>
+    <text x="165" y="56" fill="#ffffff" font-size="24" font-weight="bold" text-anchor="middle">Low fidelity</text>
+    <text x="40" y="112" fill="#212b32" font-size="17" font-weight="bold">Looks right</text>
+    <text x="40" y="140" fill="#212b32" font-size="16">Right tables, columns, formats</text>
+    <text x="40" y="164" fill="#212b32" font-size="16">and code values</text>
+    <text x="40" y="208" fill="#212b32" font-size="17" font-weight="bold">Built from</text>
+    <text x="40" y="236" fill="#212b32" font-size="16">The data specification</text>
+    <text x="40" y="280" fill="#212b32" font-size="17" font-weight="bold">Good for</text>
+    <text x="40" y="306" fill="#212b32" font-size="16">Building and testing pipelines</text>
+  </g>
+  <g>
+    <rect x="335" y="20" width="290" height="300" rx="6" fill="#f0f4f5" stroke="#005eb8" stroke-width="2"/>
+    <rect x="335" y="20" width="290" height="56" rx="6" fill="#005eb8"/>
+    <text x="480" y="56" fill="#ffffff" font-size="24" font-weight="bold" text-anchor="middle">Medium fidelity</text>
+    <text x="355" y="112" fill="#212b32" font-size="17" font-weight="bold">Behaves realistically</text>
+    <text x="355" y="140" fill="#212b32" font-size="16">Realistic relationships between</text>
+    <text x="355" y="164" fill="#212b32" font-size="16">fields and linked tables</text>
+    <text x="355" y="208" fill="#212b32" font-size="17" font-weight="bold">Built from</text>
+    <text x="355" y="236" fill="#212b32" font-size="16">Published statistics, guidelines</text>
+    <text x="355" y="280" fill="#212b32" font-size="17" font-weight="bold">Good for</text>
+    <text x="355" y="306" fill="#212b32" font-size="16">Prototypes, demos, training</text>
+  </g>
+  <g>
+    <rect x="650" y="20" width="290" height="300" rx="6" fill="#f0f4f5" stroke="#005eb8" stroke-width="2"/>
+    <rect x="650" y="20" width="290" height="56" rx="6" fill="#005eb8"/>
+    <text x="795" y="56" fill="#ffffff" font-size="24" font-weight="bold" text-anchor="middle">High fidelity</text>
+    <text x="670" y="112" fill="#212b32" font-size="17" font-weight="bold">Proven realistic</text>
+    <text x="670" y="140" fill="#212b32" font-size="16">Validated against real data,</text>
+    <text x="670" y="164" fill="#212b32" font-size="16">including privacy and fairness</text>
+    <text x="670" y="208" fill="#212b32" font-size="17" font-weight="bold">Built from</text>
+    <text x="670" y="236" fill="#212b32" font-size="16">Medium, checked on real data</text>
+    <text x="670" y="280" fill="#212b32" font-size="17" font-weight="bold">Good for</text>
+    <text x="670" y="306" fill="#212b32" font-size="16">Assurance and fairness testing</text>
+  </g>
+  <rect x="20" y="340" width="605" height="44" rx="6" fill="#ffffff" stroke="#212b32" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="322" y="368" fill="#212b32" font-size="17" text-anchor="middle">No real data used: lighter governance</text>
+  <rect x="650" y="340" width="290" height="44" rx="6" fill="#ffffff" stroke="#212b32" stroke-width="2"/>
+  <text x="795" y="368" fill="#212b32" font-size="17" text-anchor="middle">Real data used: full governance</text>
+</svg>
