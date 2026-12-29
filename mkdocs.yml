@@ -53,6 +53,7 @@ nav:
         - Qualitative Data Categorisation Improvements: our_work/qualitative-data-categorisation-improvements.md
       - Past Projects:
         - 2026:
+          - SynStar - A synthetic data generation framework: our_work/synstar-a-synthetic-data-generation-framework.md
           - Forecasting Vaccination Demand: our_work/ds_306_vaccination_forecast.md
           - Vaccine Invitations: our_work/vaccine-invitations.md
         - 2025:
@@ -157,6 +158,7 @@ nav:
         - NHS @Home Programme: our_work/open-safely.md
         - Reproducible Analytical Pipelines Squad: our_work/ds218_rap_community_of_practice.md
       - Research & Development:
+        - SynStar - A synthetic data generation framework: our_work/synstar-a-synthetic-data-generation-framework.md
         - Computer Vision retired:
           - CT Alignment & Lesion Detection: our_work/ct-alignment.md
           - Deep Learning to Detect Adrenal Lesions in CT Scans: our_work/adrenal-lesions.md
