@@ -57,7 +57,7 @@ Pathways taught us different lessons from maternity data. Published totals often
 
 We aim to publish both synthetic datasets on the [NHS England Hugging Face page](https://huggingface.co/nhsengland) soon, so that anyone can use them to build and test their work.
 
-The approach is now being taken forward to create synthetic test data for the Single Patient Record programme, and we're turning our guidance into a [synthetic data playbook](../playbooks/synthetic-data-playbook.md).
+The approach is now being taken forward to create synthetic test data for the Single Patient Record programme, and we're turning our guidance into a synthetic data playbook (coming soon!).
 
 | Output | Link |
 | ---- | ---- |
