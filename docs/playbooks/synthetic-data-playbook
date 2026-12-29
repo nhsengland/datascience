@@ -1,0 +1,22 @@
+---
+hide:
+  - navigation
+---
+
+# Synthetic Data Playbook
+
+!!! info "Coming soon"
+    We're testing this playbook on a live project creating synthetic test data for the Single Patient Record programme. We'll publish it here once we've learned from using it in practice.
+
+Synthetic data is artificial data built to look and behave like real data for a particular purpose. It lets analysts build, test and demonstrate their work without waiting for access to real patient data.
+
+This playbook will be a practical guide for data scientists and analysts in the NHS and partner organisations who need to create synthetic data. It will cover:
+
+- **Why and when to use synthetic data**, and the kinds of work it suits
+- **Choosing a level of fidelity**: how realistic your data needs to be, and what each level involves
+- **Choosing a generation method**, from simple rule-based sampling to models trained on real data
+- **Generating the data**, with a worked example using our open-source [Synthetic Data Skills](https://github.com/nhsengland/synthetic_data_skills) toolkit
+- **Checking the data**: fidelity, usefulness, privacy, and fairness and bias
+- **Governance and sharing**: what's needed when no real data is used, and when it is
+
+In the meantime, you can read about the project behind it, [SynStar](../our_work/ds353_synstar.md), or try the [Synthetic Data Skills toolkit](https://github.com/nhsengland/synthetic_data_skills).
