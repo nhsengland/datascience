@@ -4,6 +4,8 @@ summary: 'Making realistic synthetic NHS data quicker to find, create and use, s
 origin: 'NHSE'
 tags: ['LLM', 'SYNTHETIC-DATA', 'PYTHON', 'COMPLETE']
 ---
+![Three levels of synthetic data fidelity. Low fidelity has the right tables, columns, formats and code values, is built from the data specification, and is good for building and testing pipelines. Medium fidelity has realistic relationships between fields and linked tables, is built from published statistics and clinical guidelines, and is good for prototypes, demos and training. High fidelity has been validated against real data, including privacy and fairness, and is good for assurance and fairness testing. Low and medium fidelity use no real data, so governance is lighter; high fidelity uses real data, so governance is more comprehensive.](../images/synstar_fidelity_levels.svg)
+*Figure 1: The three levels of synthetic data fidelity we use, and what each one needs*
 
 Data scientists often need realistic data to build and test their work long before they can access real patient data, which is rightly protected. Approval to use real data can take months, so projects stall or teams make quick, unrealistic test data of their own.
 
